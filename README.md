@@ -105,13 +105,6 @@ We welcome contributions! Please see our [Contributing Guide](CONTRIBUTING.md) f
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## Citation
-
-If you use LymphoSeq in your research, please cite:
-
-```
-Ravishankar, S. et al. (2024). LymphoSeq: A Python toolkit for AIRR-seq analysis.
-```
 
 ## Acknowledgments
 
