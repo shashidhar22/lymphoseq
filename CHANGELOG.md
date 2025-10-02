@@ -190,7 +190,7 @@ See [MIGRATION.md](docs/MIGRATION.md) for detailed migration guide.
 ## Contributors
 
 - Shashidhar Ravishankar (@shashidhar22) - Lead Developer
-- Original R LymphoSeq2 by David Coffey and Shashidhar Ravishankar
+- Original R LymphoSeq2 by Elena Wu, David Coffey and Shashidhar Ravishankar
 
 ## Acknowledgments
 
